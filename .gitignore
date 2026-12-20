@@ -1,0 +1,10 @@
+data/orders_history.jsonl
+results/*.json
+.ipynb_checkpoints/
+__pycache__/
+notebooks/spark-warehouse/
+notebooks/__pycache__/
+metastore_db/
+derby.log
+!results/graph_metrics.json
+rapport/

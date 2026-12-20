@@ -1,0 +1,37 @@
+[
+ {
+  "rule": "R1_cumul_roles",
+  "entity_id": "T01:user:0007",
+  "tenant_id": "T01"
+ },
+ {
+  "rule": "R4_acces_hors_droits",
+  "entity_id": "T01:user:0081->T01:res:053",
+  "tenant_id": "T01"
+ },
+ {
+  "rule": "R2_ressource_tres_accedee",
+  "entity_id": "T02:res:005",
+  "tenant_id": "T02"
+ },
+ {
+  "rule": "R4_acces_hors_droits",
+  "entity_id": "T02:user:0001->T02:res:014",
+  "tenant_id": "T02"
+ },
+ {
+  "rule": "R4_acces_hors_droits",
+  "entity_id": "T03:user:0011->T03:res:026",
+  "tenant_id": "T03"
+ },
+ {
+  "rule": "R3_lien_inter_tenant",
+  "entity_id": "T03:user:0012->T01:role:admin",
+  "tenant_id": "T03"
+ },
+ {
+  "rule": "R3_lien_inter_tenant",
+  "entity_id": "T02:user:0003->T01:res:010",
+  "tenant_id": "T02"
+ }
+]

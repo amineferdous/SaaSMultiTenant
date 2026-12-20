@@ -1,0 +1,141 @@
+{
+ "tenants": [
+  {
+   "tenant_id": "T01",
+   "user": 120,
+   "role": 8,
+   "resource": 60,
+   "intra_edges": 767,
+   "role_chains": 1493,
+   "anomalies": 2
+  },
+  {
+   "tenant_id": "T02",
+   "user": 80,
+   "role": 8,
+   "resource": 40,
+   "intra_edges": 581,
+   "role_chains": 1060,
+   "anomalies": 4
+  },
+  {
+   "tenant_id": "T03",
+   "user": 50,
+   "role": 8,
+   "resource": 30,
+   "intra_edges": 337,
+   "role_chains": 648,
+   "anomalies": 2
+  }
+ ],
+ "top_roles_per_user": [
+  {
+   "id": "T01:user:0007",
+   "n_roles": 6
+  },
+  {
+   "id": "T01:user:0034",
+   "n_roles": 2
+  },
+  {
+   "id": "T01:user:0100",
+   "n_roles": 2
+  },
+  {
+   "id": "T01:user:0038",
+   "n_roles": 2
+  },
+  {
+   "id": "T01:user:0042",
+   "n_roles": 2
+  }
+ ],
+ "top_resources": [
+  {
+   "id": "T02:res:005",
+   "n_users": 56
+  },
+  {
+   "id": "T01:res:006",
+   "n_users": 30
+  },
+  {
+   "id": "T01:res:042",
+   "n_users": 27
+  },
+  {
+   "id": "T02:res:034",
+   "n_users": 26
+  },
+  {
+   "id": "T01:res:030",
+   "n_users": 23
+  }
+ ],
+ "anomalies": [
+  {
+   "tenant_id": "T01",
+   "rule": "R1_cumul_roles",
+   "entity_id": "T01:user:0007",
+   "value": 6.0,
+   "threshold": 4.0,
+   "motivation": "utilisateur avec 6 rôles"
+  },
+  {
+   "tenant_id": "T02",
+   "rule": "R2_ressource_tres_accedee",
+   "entity_id": "T02:res:005",
+   "value": 0.7,
+   "threshold": 0.5,
+   "motivation": "70.0 % des utilisateurs du tenant y ont accédé"
+  },
+  {
+   "tenant_id": "T02",
+   "rule": "R3_lien_inter_tenant",
+   "entity_id": "T02:user:0003->T01:res:010",
+   "value": 1.0,
+   "threshold": 0.0,
+   "motivation": "ACCESSED de T02 vers T01"
+  },
+  {
+   "tenant_id": "T03",
+   "rule": "R3_lien_inter_tenant",
+   "entity_id": "T03:user:0012->T01:role:admin",
+   "value": 1.0,
+   "threshold": 0.0,
+   "motivation": "HAS_ROLE de T03 vers T01"
+  },
+  {
+   "tenant_id": "T01",
+   "rule": "R4_acces_hors_droits",
+   "entity_id": "T01:user:0081->T01:res:053",
+   "value": 1.0,
+   "threshold": 0.0,
+   "motivation": "accès observé sans rôle autorisant la ressource"
+  },
+  {
+   "tenant_id": "T02",
+   "rule": "R4_acces_hors_droits",
+   "entity_id": "T02:user:0001->T02:res:014",
+   "value": 1.0,
+   "threshold": 0.0,
+   "motivation": "accès observé sans rôle autorisant la ressource"
+  },
+  {
+   "tenant_id": "T02",
+   "rule": "R4_acces_hors_droits",
+   "entity_id": "T02:user:0003->T01:res:010",
+   "value": 1.0,
+   "threshold": 0.0,
+   "motivation": "accès observé sans rôle autorisant la ressource"
+  },
+  {
+   "tenant_id": "T03",
+   "rule": "R4_acces_hors_droits",
+   "entity_id": "T03:user:0011->T03:res:026",
+   "value": 1.0,
+   "threshold": 0.0,
+   "motivation": "accès observé sans rôle autorisant la ressource"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{"restaurant_id": "R-001", "name": "Mama Sushi Bar", "city": "Rabat", "category": "sushi", "latitude": 33.978144, "longitude": -6.838012}
+{"restaurant_id": "R-002", "name": "Bab Forno", "city": "Rabat", "category": "pizza", "latitude": 33.97465, "longitude": -6.848235}
+{"restaurant_id": "R-003", "name": "Bab Gringo", "city": "Casablanca", "category": "tacos", "latitude": 33.529011, "longitude": -7.583255}
+{"restaurant_id": "R-004", "name": "Riad Slice", "city": "Agadir", "category": "pizza", "latitude": 30.382759, "longitude": -9.625992}
+{"restaurant_id": "R-005", "name": "Casa Tokyo Roll", "city": "Marrakech", "category": "sushi", "latitude": 31.593926, "longitude": -8.019321}
+{"restaurant_id": "R-006", "name": "Le Sakura", "city": "Rabat", "category": "sushi", "latitude": 34.00814, "longitude": -6.836826}
+{"restaurant_id": "R-007", "name": "Riad Forno", "city": "Casablanca", "category": "pizza", "latitude": 33.572741, "longitude": -7.586628}
+{"restaurant_id": "R-008", "name": "Riad Pho", "city": "Tanger", "category": "asiatique", "latitude": 35.745658, "longitude": -5.859157}
+{"restaurant_id": "R-009", "name": "Le Rfissa", "city": "Casablanca", "category": "marocain", "latitude": 33.57562, "longitude": -7.552286}
+{"restaurant_id": "R-010", "name": "Riad Burger Lab", "city": "Tanger", "category": "burger", "latitude": 35.721307, "longitude": -5.842188}
+{"restaurant_id": "R-011", "name": "Atlas Tokyo Roll", "city": "Tanger", "category": "sushi", "latitude": 35.713421, "longitude": -5.817178}
+{"restaurant_id": "R-012", "name": "Street Poke", "city": "Tanger", "category": "healthy", "latitude": 35.768937, "longitude": -5.82601}
+{"restaurant_id": "R-013", "name": "Casa Gringo", "city": "Rabat", "category": "tacos", "latitude": 34.040604, "longitude": -6.8851}
+{"restaurant_id": "R-014", "name": "Riad Big Bun", "city": "Tanger", "category": "burger", "latitude": 35.73796, "longitude": -5.845421}
+{"restaurant_id": "R-015", "name": "Atlas Pizzeria Roma", "city": "Tanger", "category": "pizza", "latitude": 35.726305, "longitude": -5.87229}
+{"restaurant_id": "R-016", "name": "La Smash", "city": "Casablanca", "category": "burger", "latitude": 33.56289, "longitude": -7.548118}
+{"restaurant_id": "R-017", "name": "Atlas Tokyo Roll", "city": "Marrakech", "category": "sushi", "latitude": 31.634444, "longitude": -7.942762}
+{"restaurant_id": "R-018", "name": "Mama Grill", "city": "Fes", "category": "burger", "latitude": 34.036372, "longitude": -5.019756}
+{"restaurant_id": "R-019", "name": "La O'Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.546296, "longitude": -7.616466}
+{"restaurant_id": "R-020", "name": "Casa Maki Time", "city": "Marrakech", "category": "sushi", "latitude": 31.579909, "longitude": -7.989205}
+{"restaurant_id": "R-021", "name": "La Green Bowl", "city": "Rabat", "category": "healthy", "latitude": 34.016564, "longitude": -6.804502}
+{"restaurant_id": "R-022", "name": "Mama Mezze", "city": "Agadir", "category": "libanais", "latitude": 30.417212, "longitude": -9.599948}
+{"restaurant_id": "R-023", "name": "Le Couscous Royal", "city": "Rabat", "category": "marocain", "latitude": 34.014963, "longitude": -6.880607}
+{"restaurant_id": "R-024", "name": "Chez O'Tacos", "city": "Marrakech", "category": "tacos", "latitude": 31.633162, "longitude": -7.936205}
+{"restaurant_id": "R-025", "name": "Dar Gringo", "city": "Marrakech", "category": "tacos", "latitude": 31.594355, "longitude": -8.005874}
+{"restaurant_id": "R-026", "name": "Atlas Green Bowl", "city": "Rabat", "category": "healthy", "latitude": 33.982435, "longitude": -6.842793}
+{"restaurant_id": "R-027", "name": "Atlas Bao", "city": "Agadir", "category": "asiatique", "latitude": 30.386388, "longitude": -9.637881}
+{"restaurant_id": "R-028", "name": "Atlas Smash", "city": "Rabat", "category": "burger", "latitude": 34.022533, "longitude": -6.871078}
+{"restaurant_id": "R-029", "name": "La Green Bowl", "city": "Agadir", "category": "healthy", "latitude": 30.453614, "longitude": -9.618291}
+{"restaurant_id": "R-030", "name": "Casa Tacos Express", "city": "Marrakech", "category": "tacos", "latitude": 31.670326, "longitude": -7.99553}
+{"restaurant_id": "R-031", "name": "Dar Salad Co", "city": "Casablanca", "category": "healthy", "latitude": 33.603708, "longitude": -7.557967}
+{"restaurant_id": "R-032", "name": "Dar Pastilla", "city": "Tanger", "category": "marocain", "latitude": 35.745056, "longitude": -5.881102}
+{"restaurant_id": "R-033", "name": "Atlas Grill", "city": "Casablanca", "category": "burger", "latitude": 33.542464, "longitude": -7.579286}
+{"restaurant_id": "R-034", "name": "Street Green Bowl", "city": "Rabat", "category": "healthy", "latitude": 33.992946, "longitude": -6.868915}
+{"restaurant_id": "R-035", "name": "Atlas Tajine", "city": "Casablanca", "category": "marocain", "latitude": 33.571047, "longitude": -7.574502}
+{"restaurant_id": "R-036", "name": "Le Gringo", "city": "Fes", "category": "tacos", "latitude": 34.04633, "longitude": -4.982786}
+{"restaurant_id": "R-037", "name": "Mama Maki Time", "city": "Rabat", "category": "sushi", "latitude": 33.979575, "longitude": -6.796983}
+{"restaurant_id": "R-038", "name": "Mama Wok", "city": "Tanger", "category": "asiatique", "latitude": 35.78198, "longitude": -5.867}
+{"restaurant_id": "R-039", "name": "Riad Tokyo Roll", "city": "Casablanca", "category": "sushi", "latitude": 33.60375, "longitude": -7.625183}
+{"restaurant_id": "R-040", "name": "Street Noodle", "city": "Fes", "category": "asiatique", "latitude": 34.022966, "longitude": -5.044702}
+{"restaurant_id": "R-041", "name": "Bab O'Tacos", "city": "Casablanca", "category": "tacos", "latitude": 33.566481, "longitude": -7.552626}
+{"restaurant_id": "R-042", "name": "Chez Rfissa", "city": "Fes", "category": "marocain", "latitude": 33.989378, "longitude": -5.007684}
+{"restaurant_id": "R-043", "name": "Casa Fresh", "city": "Tanger", "category": "healthy", "latitude": 35.792919, "longitude": -5.87791}
+{"restaurant_id": "R-044", "name": "Riad Pho", "city": "Tanger", "category": "asiatique", "latitude": 35.792214, "longitude": -5.796183}
+{"restaurant_id": "R-045", "name": "Bab Sushi Bar", "city": "Casablanca", "category": "sushi", "latitude": 33.610381, "longitude": -7.562149}
+{"restaurant_id": "R-046", "name": "La Sakura", "city": "Marrakech", "category": "sushi", "latitude": 31.626849, "longitude": -7.958581}
+{"restaurant_id": "R-047", "name": "Bab Fresh", "city": "Marrakech", "category": "healthy", "latitude": 31.657927, "longitude": -8.020489}
+{"restaurant_id": "R-048", "name": "Dar Rfissa", "city": "Marrakech", "category": "marocain", "latitude": 31.58372, "longitude": -8.021325}
+{"restaurant_id": "R-049", "name": "Le Slice", "city": "Rabat", "category": "pizza", "latitude": 34.003461, "longitude": -6.794264}
+{"restaurant_id": "R-050", "name": "Casa Pastilla", "city": "Marrakech", "category": "marocain", "latitude": 31.630316, "longitude": -7.950364}
+{"restaurant_id": "R-051", "name": "Bab Rfissa", "city": "Marrakech", "category": "marocain", "latitude": 31.671778, "longitude": -7.941825}
+{"restaurant_id": "R-052", "name": "La Pho", "city": "Casablanca", "category": "asiatique", "latitude": 33.535262, "longitude": -7.595588}
+{"restaurant_id": "R-053", "name": "Mama Tajine", "city": "Casablanca", "category": "marocain", "latitude": 33.544369, "longitude": -7.609522}
+{"restaurant_id": "R-054", "name": "Street Sakura", "city": "Casablanca", "category": "sushi", "latitude": 33.548411, "longitude": -7.626075}
+{"restaurant_id": "R-055", "name": "Mama Gringo", "city": "Rabat", "category": "tacos", "latitude": 33.98718, "longitude": -6.824817}
+{"restaurant_id": "R-056", "name": "Bab Mezze", "city": "Casablanca", "category": "libanais", "latitude": 33.557012, "longitude": -7.620226}
+{"restaurant_id": "R-057", "name": "Chez Poke", "city": "Rabat", "category": "healthy", "latitude": 34.026305, "longitude": -6.847554}
+{"restaurant_id": "R-058", "name": "Bab Poke", "city": "Casablanca", "category": "healthy", "latitude": 33.574326, "longitude": -7.633371}
+{"restaurant_id": "R-059", "name": "Le Tajine", "city": "Agadir", "category": "marocain", "latitude": 30.404356, "longitude": -9.644141}
+{"restaurant_id": "R-060", "name": "La Big Bun", "city": "Tanger", "category": "burger", "latitude": 35.794459, "longitude": -5.816403}
+{"restaurant_id": "R-061", "name": "La Mezze", "city": "Agadir", "category": "libanais", "latitude": 30.447842, "longitude": -9.639154}
+{"restaurant_id": "R-062", "name": "Mama Sushi Bar", "city": "Casablanca", "category": "sushi", "latitude": 33.549992, "longitude": -7.638117}
+{"restaurant_id": "R-063", "name": "Le Smash", "city": "Casablanca", "category": "burger", "latitude": 33.529762, "longitude": -7.553523}
+{"restaurant_id": "R-064", "name": "Bab Fresh", "city": "Rabat", "category": "healthy", "latitude": 34.063567, "longitude": -6.864814}
+{"restaurant_id": "R-065", "name": "Le Couscous Royal", "city": "Casablanca", "category": "marocain", "latitude": 33.54929, "longitude": -7.621685}
+{"restaurant_id": "R-066", "name": "Bab Smash", "city": "Agadir", "category": "burger", "latitude": 30.406796, "longitude": -9.598091}
+{"restaurant_id": "R-067", "name": "Chez Poke", "city": "Casablanca", "category": "healthy", "latitude": 33.526795, "longitude": -7.637957}
+{"restaurant_id": "R-068", "name": "Bab Pastilla", "city": "Marrakech", "category": "marocain", "latitude": 31.604068, "longitude": -7.986394}
+{"restaurant_id": "R-069", "name": "Atlas Mezze", "city": "Tanger", "category": "libanais", "latitude": 35.806531, "longitude": -5.853222}
+{"restaurant_id": "R-070", "name": "Street Couscous Royal", "city": "Casablanca", "category": "marocain", "latitude": 33.606329, "longitude": -7.569127}
+{"restaurant_id": "R-071", "name": "Street Beyrouth", "city": "Marrakech", "category": "libanais", "latitude": 31.663199, "longitude": -8.029674}
+{"restaurant_id": "R-072", "name": "Mama Smash", "city": "Marrakech", "category": "burger", "latitude": 31.58504, "longitude": -7.964577}
+{"restaurant_id": "R-073", "name": "Riad Smash", "city": "Rabat", "category": "burger", "latitude": 34.040169, "longitude": -6.887076}
+{"restaurant_id": "R-074", "name": "Atlas Burger Lab", "city": "Casablanca", "category": "burger", "latitude": 33.549424, "longitude": -7.543621}
+{"restaurant_id": "R-075", "name": "Dar Green Bowl", "city": "Agadir", "category": "healthy", "latitude": 30.474367, "longitude": -9.617145}
+{"restaurant_id": "R-076", "name": "Street Slice", "city": "Rabat", "category": "pizza", "latitude": 33.979289, "longitude": -6.863707}
+{"restaurant_id": "R-077", "name": "Bab Tajine", "city": "Tanger", "category": "marocain", "latitude": 35.718585, "longitude": -5.802296}
+{"restaurant_id": "R-078", "name": "Mama Pizza Napoli", "city": "Casablanca", "category": "pizza", "latitude": 33.553065, "longitude": -7.576833}
+{"restaurant_id": "R-079", "name": "Riad Tokyo Roll", "city": "Casablanca", "category": "sushi", "latitude": 33.599531, "longitude": -7.567732}
+{"restaurant_id": "R-080", "name": "Riad Smash", "city": "Marrakech", "category": "burger", "latitude": 31.583879, "longitude": -7.947571}
+{"restaurant_id": "R-081", "name": "Bab Shawarma", "city": "Fes", "category": "libanais", "latitude": 34.059089, "longitude": -4.982513}
+{"restaurant_id": "R-082", "name": "Riad Forno", "city": "Marrakech", "category": "pizza", "latitude": 31.588009, "longitude": -8.026914}
+{"restaurant_id": "R-083", "name": "Mama Gringo", "city": "Marrakech", "category": "tacos", "latitude": 31.635353, "longitude": -7.968323}
+{"restaurant_id": "R-084", "name": "Atlas Rfissa", "city": "Marrakech", "category": "marocain", "latitude": 31.579831, "longitude": -7.95133}
+{"restaurant_id": "R-085", "name": "Bab Tacos House", "city": "Tanger", "category": "tacos", "latitude": 35.784073, "longitude": -5.836614}
+{"restaurant_id": "R-086", "name": "Dar Smash", "city": "Fes", "category": "burger", "latitude": 33.991174, "longitude": -4.992807}
+{"restaurant_id": "R-087", "name": "Le Mezze", "city": "Rabat", "category": "libanais", "latitude": 34.061947, "longitude": -6.862868}
+{"restaurant_id": "R-088", "name": "Le Couscous Royal", "city": "Casablanca", "category": "marocain", "latitude": 33.556277, "longitude": -7.574647}
+{"restaurant_id": "R-089", "name": "Chez Tokyo Roll", "city": "Tanger", "category": "sushi", "latitude": 35.715566, "longitude": -5.857123}
+{"restaurant_id": "R-090", "name": "Atlas Rfissa", "city": "Tanger", "category": "marocain", "latitude": 35.780387, "longitude": -5.855446}
+{"restaurant_id": "R-091", "name": "Bab O'Tacos", "city": "Rabat", "category": "tacos", "latitude": 34.002067, "longitude": -6.883015}
+{"restaurant_id": "R-092", "name": "Atlas Burger Lab", "city": "Rabat", "category": "burger", "latitude": 34.05289, "longitude": -6.794789}
+{"restaurant_id": "R-093", "name": "Mama Smash", "city": "Rabat", "category": "burger", "latitude": 34.062555, "longitude": -6.798546}
+{"restaurant_id": "R-094", "name": "La Tacos Express", "city": "Casablanca", "category": "tacos", "latitude": 33.618374, "longitude": -7.626539}
+{"restaurant_id": "R-095", "name": "Le Grill", "city": "Fes", "category": "burger", "latitude": 33.991238, "longitude": -4.968029}
+{"restaurant_id": "R-096", "name": "La Pizza Napoli", "city": "Marrakech", "category": "pizza", "latitude": 31.674496, "longitude": -7.962941}
+{"restaurant_id": "R-097", "name": "Mama Maki Time", "city": "Rabat", "category": "sushi", "latitude": 34.008511, "longitude": -6.879509}
+{"restaurant_id": "R-098", "name": "Street Fresh", "city": "Rabat", "category": "healthy", "latitude": 33.982904, "longitude": -6.79896}
+{"restaurant_id": "R-099", "name": "Casa Grill", "city": "Tanger", "category": "burger", "latitude": 35.715998, "longitude": -5.844984}
+{"restaurant_id": "R-100", "name": "Street Gringo", "city": "Fes", "category": "tacos", "latitude": 34.043666, "longitude": -4.972374}
+{"restaurant_id": "R-101", "name": "Casa Forno", "city": "Casablanca", "category": "pizza", "latitude": 33.548032, "longitude": -7.613227}
+{"restaurant_id": "R-102", "name": "Street Pastilla", "city": "Marrakech", "category": "marocain", "latitude": 31.667927, "longitude": -7.949904}
+{"restaurant_id": "R-103", "name": "Le Tajine", "city": "Marrakech", "category": "marocain", "latitude": 31.672847, "longitude": -7.990011}
+{"restaurant_id": "R-104", "name": "Casa Tokyo Roll", "city": "Marrakech", "category": "sushi", "latitude": 31.584398, "longitude": -7.938422}
+{"restaurant_id": "R-105", "name": "Mama Bao", "city": "Casablanca", "category": "asiatique", "latitude": 33.551275, "longitude": -7.614226}
+{"restaurant_id": "R-106", "name": "Mama Smash", "city": "Tanger", "category": "burger", "latitude": 35.739584, "longitude": -5.828268}
+{"restaurant_id": "R-107", "name": "La Sushi Bar", "city": "Rabat", "category": "sushi", "latitude": 33.991687, "longitude": -6.801004}
+{"restaurant_id": "R-108", "name": "Atlas Rfissa", "city": "Marrakech", "category": "marocain", "latitude": 31.679148, "longitude": -7.986104}
+{"restaurant_id": "R-109", "name": "Dar Tajine", "city": "Casablanca", "category": "marocain", "latitude": 33.54057, "longitude": -7.584213}
+{"restaurant_id": "R-110", "name": "Casa Salad Co", "city": "Rabat", "category": "healthy", "latitude": 34.059625, "longitude": -6.816634}
+{"restaurant_id": "R-111", "name": "Bab Shawarma", "city": "Rabat", "category": "libanais", "latitude": 34.008587, "longitude": -6.85778}
+{"restaurant_id": "R-112", "name": "Riad Grill", "city": "Casablanca", "category": "burger", "latitude": 33.535687, "longitude": -7.58946}
+{"restaurant_id": "R-113", "name": "Le Rfissa", "city": "Marrakech", "category": "marocain", "latitude": 31.669179, "longitude": -7.992644}
+{"restaurant_id": "R-114", "name": "Casa Beyrouth", "city": "Marrakech", "category": "libanais", "latitude": 31.592225, "longitude": -7.98858}
+{"restaurant_id": "R-115", "name": "Riad Pho", "city": "Tanger", "category": "asiatique", "latitude": 35.709518, "longitude": -5.844848}
+{"restaurant_id": "R-116", "name": "Atlas Noodle", "city": "Agadir", "category": "asiatique", "latitude": 30.456111, "longitude": -9.62572}
+{"restaurant_id": "R-117", "name": "Atlas Tacos House", "city": "Casablanca", "category": "tacos", "latitude": 33.57825, "longitude": -7.635845}
+{"restaurant_id": "R-118", "name": "Riad Tajine", "city": "Fes", "category": "marocain", "latitude": 34.032651, "longitude": -5.027422}
+{"restaurant_id": "R-119", "name": "Bab Big Bun", "city": "Casablanca", "category": "burger", "latitude": 33.592958, "longitude": -7.628587}
+{"restaurant_id": "R-120", "name": "Mama Rfissa", "city": "Casablanca", "category": "marocain", "latitude": 33.545458, "longitude": -7.579694}
+{"restaurant_id": "R-121", "name": "Atlas Grill", "city": "Casablanca", "category": "burger", "latitude": 33.618994, "longitude": -7.575342}
+{"restaurant_id": "R-122", "name": "Bab Noodle", "city": "Fes", "category": "asiatique", "latitude": 34.0228, "longitude": -5.054872}
+{"restaurant_id": "R-123", "name": "Chez Burger Lab", "city": "Rabat", "category": "burger", "latitude": 33.990312, "longitude": -6.803115}
+{"restaurant_id": "R-124", "name": "Casa O'Tacos", "city": "Marrakech", "category": "tacos", "latitude": 31.646236, "longitude": -7.938584}
+{"restaurant_id": "R-125", "name": "Street Slice", "city": "Casablanca", "category": "pizza", "latitude": 33.559332, "longitude": -7.600164}
+{"restaurant_id": "R-126", "name": "Bab Burger Lab", "city": "Casablanca", "category": "burger", "latitude": 33.543622, "longitude": -7.542814}
+{"restaurant_id": "R-127", "name": "Dar Pastilla", "city": "Rabat", "category": "marocain", "latitude": 33.993044, "longitude": -6.815553}
+{"restaurant_id": "R-128", "name": "Riad Noodle", "city": "Casablanca", "category": "asiatique", "latitude": 33.612748, "longitude": -7.591295}
+{"restaurant_id": "R-129", "name": "Riad Forno", "city": "Agadir", "category": "pizza", "latitude": 30.469992, "longitude": -9.642664}
+{"restaurant_id": "R-130", "name": "Mama Sushi Bar", "city": "Casablanca", "category": "sushi", "latitude": 33.594086, "longitude": -7.62139}
+{"restaurant_id": "R-131", "name": "Le Green Bowl", "city": "Rabat", "category": "healthy", "latitude": 34.06406, "longitude": -6.858676}
+{"restaurant_id": "R-132", "name": "Chez Bao", "city": "Casablanca", "category": "asiatique", "latitude": 33.589543, "longitude": -7.601938}
+{"restaurant_id": "R-133", "name": "Atlas Salad Co", "city": "Rabat", "category": "healthy", "latitude": 33.981796, "longitude": -6.883776}
+{"restaurant_id": "R-134", "name": "Le Shawarma", "city": "Casablanca", "category": "libanais", "latitude": 33.561113, "longitude": -7.562927}
+{"restaurant_id": "R-135", "name": "Le Beyrouth", "city": "Rabat", "category": "libanais", "latitude": 34.041426, "longitude": -6.872028}
+{"restaurant_id": "R-136", "name": "Dar Bao", "city": "Marrakech", "category": "asiatique", "latitude": 31.615925, "longitude": -7.941401}
+{"restaurant_id": "R-137", "name": "Dar Mezze", "city": "Casablanca", "category": "libanais", "latitude": 33.527165, "longitude": -7.636315}
+{"restaurant_id": "R-138", "name": "Casa Forno", "city": "Casablanca", "category": "pizza", "latitude": 33.597829, "longitude": -7.549945}
+{"restaurant_id": "R-139", "name": "Street Burger Lab", "city": "Rabat", "category": "burger", "latitude": 33.997117, "longitude": -6.819936}
+{"restaurant_id": "R-140", "name": "Casa Burger Lab", "city": "Rabat", "category": "burger", "latitude": 34.043057, "longitude": -6.832043}
+{"restaurant_id": "R-141", "name": "Chez O'Tacos", "city": "Fes", "category": "tacos", "latitude": 33.978826, "longitude": -4.986243}
+{"restaurant_id": "R-142", "name": "Casa Mezze", "city": "Rabat", "category": "libanais", "latitude": 34.05238, "longitude": -6.878329}
+{"restaurant_id": "R-143", "name": "Casa Forno", "city": "Marrakech", "category": "pizza", "latitude": 31.640225, "longitude": -7.99832}
+{"restaurant_id": "R-144", "name": "Riad Green Bowl", "city": "Rabat", "category": "healthy", "latitude": 34.022088, "longitude": -6.852431}
+{"restaurant_id": "R-145", "name": "Le Beyrouth", "city": "Casablanca", "category": "libanais", "latitude": 33.571269, "longitude": -7.585338}
+{"restaurant_id": "R-146", "name": "Le Beyrouth", "city": "Casablanca", "category": "libanais", "latitude": 33.549589, "longitude": -7.631392}
+{"restaurant_id": "R-147", "name": "Atlas Noodle", "city": "Casablanca", "category": "asiatique", "latitude": 33.54652, "longitude": -7.598116}
+{"restaurant_id": "R-148", "name": "Bab Tajine", "city": "Marrakech", "category": "marocain", "latitude": 31.657475, "longitude": -8.001708}
+{"restaurant_id": "R-149", "name": "Street Grill", "city": "Casablanca", "category": "burger", "latitude": 33.596907, "longitude": -7.619881}
+{"restaurant_id": "R-150", "name": "Dar Couscous Royal", "city": "Casablanca", "category": "marocain", "latitude": 33.551235, "longitude": -7.549043}
+{"restaurant_id": "R-151", "name": "Mama Tacos Express", "city": "Casablanca", "category": "tacos", "latitude": 33.622345, "longitude": -7.589068}
+{"restaurant_id": "R-152", "name": "Atlas Tacos House", "city": "Casablanca", "category": "tacos", "latitude": 33.533333, "longitude": -7.592324}
+{"restaurant_id": "R-153", "name": "Street Wok", "city": "Fes", "category": "asiatique", "latitude": 34.055788, "longitude": -5.034511}
+{"restaurant_id": "R-154", "name": "Le Rfissa", "city": "Casablanca", "category": "marocain", "latitude": 33.574367, "longitude": -7.622024}
+{"restaurant_id": "R-155", "name": "Le Pizzeria Roma", "city": "Marrakech", "category": "pizza", "latitude": 31.601265, "longitude": -7.994229}
+{"restaurant_id": "R-156", "name": "Casa Tajine", "city": "Casablanca", "category": "marocain", "latitude": 33.583042, "longitude": -7.574636}
+{"restaurant_id": "R-157", "name": "Street Slice", "city": "Casablanca", "category": "pizza", "latitude": 33.590932, "longitude": -7.621285}
+{"restaurant_id": "R-158", "name": "Chez Pastilla", "city": "Rabat", "category": "marocain", "latitude": 34.025704, "longitude": -6.885273}
+{"restaurant_id": "R-159", "name": "Bab Shawarma", "city": "Casablanca", "category": "libanais", "latitude": 33.587018, "longitude": -7.630685}
+{"restaurant_id": "R-160", "name": "Mama Grill", "city": "Casablanca", "category": "burger", "latitude": 33.589881, "longitude": -7.598015}
+{"restaurant_id": "R-161", "name": "Mama Fresh", "city": "Casablanca", "category": "healthy", "latitude": 33.524921, "longitude": -7.563134}
+{"restaurant_id": "R-162", "name": "Mama Pastilla", "city": "Fes", "category": "marocain", "latitude": 33.988467, "longitude": -5.057212}
+{"restaurant_id": "R-163", "name": "Le Beyrouth", "city": "Agadir", "category": "libanais", "latitude": 30.418422, "longitude": -9.559816}
+{"restaurant_id": "R-164", "name": "La Sushi Bar", "city": "Rabat", "category": "sushi", "latitude": 33.97607, "longitude": -6.87735}
+{"restaurant_id": "R-165", "name": "Le Cedre", "city": "Fes", "category": "libanais", "latitude": 34.041825, "longitude": -5.040631}
+{"restaurant_id": "R-166", "name": "Bab Sakura", "city": "Rabat", "category": "sushi", "latitude": 34.06345, "longitude": -6.880721}
+{"restaurant_id": "R-167", "name": "Casa Couscous Royal", "city": "Marrakech", "category": "marocain", "latitude": 31.663229, "longitude": -8.02675}
+{"restaurant_id": "R-168", "name": "Chez Fresh", "city": "Agadir", "category": "healthy", "latitude": 30.386429, "longitude": -9.576869}
+{"restaurant_id": "R-169", "name": "Dar Tokyo Roll", "city": "Tanger", "category": "sushi", "latitude": 35.770973, "longitude": -5.864389}
+{"restaurant_id": "R-170", "name": "Chez Pastilla", "city": "Rabat", "category": "marocain", "latitude": 34.064755, "longitude": -6.875952}
+{"restaurant_id": "R-171", "name": "Dar Sakura", "city": "Rabat", "category": "sushi", "latitude": 33.97501, "longitude": -6.835366}
+{"restaurant_id": "R-172", "name": "Street Pizza Napoli", "city": "Tanger", "category": "pizza", "latitude": 35.748484, "longitude": -5.838427}
+{"restaurant_id": "R-173", "name": "Mama Grill", "city": "Fes", "category": "burger", "latitude": 34.026362, "longitude": -5.015226}
+{"restaurant_id": "R-174", "name": "Bab Pho", "city": "Tanger", "category": "asiatique", "latitude": 35.727376, "longitude": -5.883649}
+{"restaurant_id": "R-175", "name": "Dar Pho", "city": "Agadir", "category": "asiatique", "latitude": 30.454157, "longitude": -9.570103}
+{"restaurant_id": "R-176", "name": "Atlas Tokyo Roll", "city": "Rabat", "category": "sushi", "latitude": 33.981608, "longitude": -6.878754}
+{"restaurant_id": "R-177", "name": "Atlas Tacos House", "city": "Rabat", "category": "tacos", "latitude": 33.974965, "longitude": -6.878573}
+{"restaurant_id": "R-178", "name": "Bab Green Bowl", "city": "Agadir", "category": "healthy", "latitude": 30.383226, "longitude": -9.597708}
+{"restaurant_id": "R-179", "name": "Chez Sushi Bar", "city": "Rabat", "category": "sushi", "latitude": 34.070512, "longitude": -6.818392}
+{"restaurant_id": "R-180", "name": "La Pastilla", "city": "Fes", "category": "marocain", "latitude": 33.996888, "longitude": -4.976701}
+{"restaurant_id": "R-181", "name": "Le Rfissa", "city": "Fes", "category": "marocain", "latitude": 34.029144, "longitude": -5.032578}
+{"restaurant_id": "R-182", "name": "Atlas Smash", "city": "Rabat", "category": "burger", "latitude": 33.996316, "longitude": -6.795167}
+{"restaurant_id": "R-183", "name": "Riad Smash", "city": "Marrakech", "category": "burger", "latitude": 31.611408, "longitude": -8.027417}
+{"restaurant_id": "R-184", "name": "Casa Maki Time", "city": "Casablanca", "category": "sushi", "latitude": 33.612641, "longitude": -7.622926}
+{"restaurant_id": "R-185", "name": "Bab Tacos House", "city": "Fes", "category": "tacos", "latitude": 34.031732, "longitude": -5.021822}
+{"restaurant_id": "R-186", "name": "Casa Gringo", "city": "Fes", "category": "tacos", "latitude": 34.041892, "longitude": -5.020653}
+{"restaurant_id": "R-187", "name": "Riad Salad Co", "city": "Rabat", "category": "healthy", "latitude": 34.006925, "longitude": -6.815136}
+{"restaurant_id": "R-188", "name": "Riad Sushi Bar", "city": "Rabat", "category": "sushi", "latitude": 34.000538, "longitude": -6.839989}
+{"restaurant_id": "R-189", "name": "Chez Green Bowl", "city": "Rabat", "category": "healthy", "latitude": 33.993064, "longitude": -6.862503}
+{"restaurant_id": "R-190", "name": "Bab Cedre", "city": "Marrakech", "category": "libanais", "latitude": 31.669054, "longitude": -8.017898}
+{"restaurant_id": "R-191", "name": "Chez Pizza Napoli", "city": "Casablanca", "category": "pizza", "latitude": 33.523362, "longitude": -7.604304}
+{"restaurant_id": "R-192", "name": "Bab Salad Co", "city": "Casablanca", "category": "healthy", "latitude": 33.564424, "longitude": -7.609685}
+{"restaurant_id": "R-193", "name": "Riad Fresh", "city": "Casablanca", "category": "healthy", "latitude": 33.538962, "longitude": -7.638389}
+{"restaurant_id": "R-194", "name": "Atlas Sushi Bar", "city": "Fes", "category": "sushi", "latitude": 33.974467, "longitude": -5.043331}
+{"restaurant_id": "R-195", "name": "Mama Grill", "city": "Tanger", "category": "burger", "latitude": 35.806214, "longitude": -5.878387}
+{"restaurant_id": "R-196", "name": "Riad Fresh", "city": "Fes", "category": "healthy", "latitude": 34.028288, "longitude": -5.006042}
+{"restaurant_id": "R-197", "name": "Chez Sushi Bar", "city": "Marrakech", "category": "sushi", "latitude": 31.585653, "longitude": -8.028577}
+{"restaurant_id": "R-198", "name": "Chez Sushi Bar", "city": "Casablanca", "category": "sushi", "latitude": 33.524335, "longitude": -7.584708}
+{"restaurant_id": "R-199", "name": "Mama Sakura", "city": "Agadir", "category": "sushi", "latitude": 30.429626, "longitude": -9.583831}
+{"restaurant_id": "R-200", "name": "Riad Shawarma", "city": "Marrakech", "category": "libanais", "latitude": 31.630358, "longitude": -8.024723}

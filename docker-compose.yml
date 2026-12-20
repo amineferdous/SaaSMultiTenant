@@ -1,0 +1,172 @@
+# Plateforme Big Data SaaS multi-tenant - Jalon 1
+# Kafka (KRaft) + Spark 3.5 standalone (1 Master + 2 Workers) + MinIO + Jupyter/PySpark
+#
+# Le Master, les Workers et Jupyter utilisent la MÊME image : Spark 3.5.0 et la même
+# version de Python côté Driver et Executors (sinon PySpark échoue avec
+# "Python in worker has different version than that in driver").
+
+x-spark-image: &spark-image quay.io/jupyter/pyspark-notebook:spark-3.5.0
+
+x-spark-worker: &spark-worker
+  image: *spark-image
+  user: root
+  depends_on: [spark-master]
+  environment:
+    SPARK_NO_DAEMONIZE: "true"
+  # le healthcheck intégré à l'image teste un serveur Jupyter, absent ici
+  healthcheck:
+    disable: true
+  networks: [bigdata]
+
+services:
+  # ---------------------------------------------------------------- Kafka (KRaft)
+  kafka:
+    image: apache/kafka:3.8.0
+    container_name: kafka
+    hostname: kafka
+    ports:
+      - "9094:9094"            # accès depuis la machine hôte (producer.py local)
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,EXTERNAL://:9094
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,EXTERNAL://localhost:9094
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_NUM_PARTITIONS: 3
+      CLUSTER_ID: "q1Sh-9_ISia_zwGINzRvyQ"
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list"]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+    networks: [bigdata]
+
+  # Création du topic orders (3 partitions) puis arrêt
+  kafka-init:
+    image: apache/kafka:3.8.0
+    container_name: kafka-init
+    depends_on:
+      kafka:
+        condition: service_healthy
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --create --if-not-exists \
+          --topic orders --partitions 3 --replication-factor 1
+        /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --describe --topic orders
+    networks: [bigdata]
+
+  # ---------------------------------------------------------------- Spark standalone
+  spark-master:
+    image: *spark-image
+    container_name: spark-master
+    hostname: spark-master
+    user: root
+    command: >
+      /usr/local/spark/bin/spark-class org.apache.spark.deploy.master.Master
+      --host spark-master --port 7077 --webui-port 8080
+    healthcheck:
+      disable: true
+    ports:
+      - "8080:8080"            # Spark Master UI
+      - "7077:7077"
+    networks: [bigdata]
+
+  spark-worker-1:
+    <<: *spark-worker
+    container_name: spark-worker-1
+    hostname: spark-worker-1
+    command: >
+      /usr/local/spark/bin/spark-class org.apache.spark.deploy.worker.Worker
+      spark://spark-master:7077 --cores 2 --memory 2g --webui-port 8081
+      --work-dir /tmp/spark-work
+    ports:
+      - "8081:8081"
+
+  spark-worker-2:
+    <<: *spark-worker
+    container_name: spark-worker-2
+    hostname: spark-worker-2
+    command: >
+      /usr/local/spark/bin/spark-class org.apache.spark.deploy.worker.Worker
+      spark://spark-master:7077 --cores 2 --memory 2g --webui-port 8082
+      --work-dir /tmp/spark-work
+    ports:
+      - "8082:8082"
+
+  # ---------------------------------------------------------------- MinIO (S3)
+  # Les images officielles minio/minio et minio/mc ne sont plus publiées sur Docker Hub
+  # (fin 2025) : on utilise les images Bitnami archivées (même binaire MinIO, même API S3).
+  minio:
+    image: bitnamilegacy/minio:2025.7.23
+    container_name: minio
+    hostname: minio
+    user: root
+    entrypoint: ["/opt/bitnami/minio/bin/minio"]
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    ports:
+      - "9000:9000"            # API S3
+      - "9001:9001"            # Console web
+    volumes:
+      - minio-data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:9000/minio/health/live"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks: [bigdata]
+
+  # Client MinIO : crée le bucket `lake`, dépose le référentiel restaurants,
+  # puis reste actif pour les commandes `mc` (ex. mc ls --recursive local/lake/)
+  mc:
+    image: bitnamilegacy/minio-client:2025.7.21
+    container_name: mc
+    user: root
+    depends_on:
+      minio:
+        condition: service_healthy
+    volumes:
+      - ./data:/data
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        mc alias set local http://minio:9000 minioadmin minioadmin
+        mc mb --ignore-existing local/lake
+        mc cp /data/restaurants.json local/lake/reference/restaurants.json
+        echo "Bucket lake prêt"; mc ls local/
+        tail -f /dev/null
+    networks: [bigdata]
+
+  # ---------------------------------------------------------------- Jupyter (Driver)
+  jupyter:
+    image: *spark-image
+    container_name: jupyter
+    hostname: jupyter
+    depends_on: [spark-master, minio]
+    environment:
+      JUPYTER_TOKEN: bigdata
+    ports:
+      - "8888:8888"            # JupyterLab  -> http://localhost:8888/?token=bigdata
+      - "4040-4045:4040-4045"  # Spark UI de l'application (Driver)
+    volumes:
+      - ./notebooks:/home/jovyan/work/notebooks
+      - ./data:/home/jovyan/work/data
+      - ./results:/home/jovyan/work/results
+    networks: [bigdata]
+
+volumes:
+  minio-data:
+
+networks:
+  bigdata:
+    name: bigdata
